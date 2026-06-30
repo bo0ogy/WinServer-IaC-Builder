@@ -1,0 +1,15 @@
+# Ignore the local configuration file to prevent credential leaks
+00-Variables.ps1
+
+# Ignore PowerShell logs and temporary files
+*.log
+*.err
+*.tmp
+transcript.txt
+
+# VS Code directory (if you use it to edit scripts)
+.vscode/
+
+# Ignore old backup files
+*.bak
+*.old
